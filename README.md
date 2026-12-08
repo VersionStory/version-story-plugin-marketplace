@@ -1,5 +1,19 @@
 # Version Story: document comparison for Claude, ChatGPT, and Grok
 
+> **The plugin is discontinued.** Version Story now ships as a hosted MCP connector, which each
+> assistant adds from one URL:
+>
+> ```text
+> https://mcp-compare.versionstory.com/mcp
+> ```
+>
+> **Already installed? Nothing breaks and nothing has to change today.** The plugin is a pointer
+> to that same hosted server, so it keeps working and its tools stay current. To move to the
+> supported path, add the connector
+> ([Claude](https://www.versionstory.com/help/set-up-claude-connector)) and then uninstall the
+> plugin. This repository is archived: it stays readable so marketplace refreshes and re-installs
+> of the last version keep working.
+
 Version Story is a deterministic document comparison engine for lawyers. Give it two versions
 of a Word or PDF document and it returns a true redline: every insertion, deletion, and move,
 as a Word file with tracked changes or a PDF. It also merges parallel edits into one
@@ -26,15 +40,16 @@ Supported inputs are Word (`.docx`, `.doc`) and PDF, including scanned PDFs. Foo
 numbering, and formatting are preserved. The comparison is produced by a rules-based engine, so
 the same two documents always give the same redline.
 
-## Install
+## Legacy install (the plugin, discontinued)
 
 | Assistant | How | Guide |
 | --- | --- | --- |
-| Claude desktop, Cowork, Claude Code | Plugin from this repository (below) | [Plugin installation guide](https://www.versionstory.com/developers/plugin/claude-installation-guide) |
-| Claude in a browser | Hosted connector | [Connector installation guide](https://www.versionstory.com/developers/mcp/claude-installation-guide) |
+| Claude (desktop, browser, Cowork, Claude Code) | **Hosted connector** — the supported path | [Connector installation guide](https://www.versionstory.com/help/set-up-claude-connector) |
 | ChatGPT | Plugin from ChatGPT's plugin directory | [Version Story in the plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6ab400006af081919da14c4f6b0048c0), [ChatGPT installation guide](https://www.versionstory.com/developers/mcp/chatgpt-installation-guide) |
-| Grok Build | Plugin in [`grok/`](grok/) | [MCP server overview](https://www.versionstory.com/developers/mcp/overview) |
 | Any other MCP client | The hosted MCP server | [MCP server overview](https://www.versionstory.com/developers/mcp/overview) |
+
+The plugin installs below still work — the repository is archived, not removed, and an installed
+plugin keeps pointing at the same server — but they are **legacy** and no longer the way in.
 
 A Version Story account is required, and is free to start at
 [app.versionstory.com](https://app.versionstory.com/register?trial).
@@ -53,6 +68,8 @@ In Claude Code:
 /plugin marketplace add VersionStory/version-story-plugin-marketplace
 /plugin install version-story@version-story
 ```
+
+The same commands keep working against the archived repository.
 
 Organization owners can instead download the
 [latest production plugin](https://assets.versionstory.com/plugins/version-story-mcp-plugin.plugin)

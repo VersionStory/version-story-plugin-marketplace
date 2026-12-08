@@ -1,8 +1,8 @@
 {
   "name": "version-story",
   "displayName": "Version Story",
-  "version": "0.32.0",
-  "description": "Compare two versions of a Word or PDF document and get a true redline: Word tracked changes or a PDF. Also edits documents as tracked changes, merges parallel revisions, combines independent drafts, and builds version histories. Hosted MCP server with OAuth; Version Story account required.",
+  "version": "0.33.0",
+  "description": "Discontinued — Version Story is now a hosted connector at https://mcp-compare.versionstory.com/mcp. Already installed? This plugin points at that same server and keeps working. Compare two versions of a Word or PDF document and get a true redline: Word tracked changes or a PDF; also edits as tracked changes, merges parallel revisions, and builds version histories. Version Story account required.",
   "author": {
     "name": "Version Story",
     "url": "https://versionstory.com"
