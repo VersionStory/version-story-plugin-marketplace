@@ -4,13 +4,13 @@
     "name": "Version Story"
   },
   "metadata": {
-    "description": "Official Version Story plugins for document comparison and redlining."
+    "description": "Official Version Story plugins — discontinued: use the hosted MCP connector at https://mcp-compare.versionstory.com/mcp."
   },
   "plugins": [
     {
       "name": "version-story",
       "source": "./claude",
-      "description": "Compare two versions of a Word or PDF document and get a true redline: Word tracked changes or a PDF. Also edits documents as tracked changes, merges parallel revisions, combines independent drafts, and builds version histories. Hosted MCP server with OAuth; Version Story account required."
+      "description": "Discontinued — use the hosted connector at https://mcp-compare.versionstory.com/mcp. This plugin points at the same server, so an installed copy keeps working."
     }
   ]
 }
